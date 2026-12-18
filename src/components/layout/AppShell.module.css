@@ -135,12 +135,10 @@
     font-weight: 700;
   }
 
-  .mobileBrandMark {
-    width: 16px;
-    height: 16px;
-    border: 4px solid var(--primary);
-    border-radius: 5px;
-    transform: rotate(45deg);
+  .mobileBrand img {
+    width: 24px;
+    height: 28px;
+    object-fit: contain;
   }
 
   .menuButton,

@@ -1,7 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Tools application icon">
-  <rect width="64" height="64" rx="14" fill="#334155"/>
-  <rect x="15" y="15" width="14" height="14" rx="3" fill="#f8fafc"/>
-  <rect x="35" y="15" width="14" height="14" rx="3" fill="#cbd5e1"/>
-  <rect x="15" y="35" width="14" height="14" rx="3" fill="#cbd5e1"/>
-  <rect x="35" y="35" width="14" height="14" rx="3" fill="#f8fafc"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="GIRAFEX">
+  <rect width="64" height="64" rx="14" fill="#1D1D1F"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 20 19 7M38 19 37 6"/>
+    <path d="M18 7c-3-1-5 1-4 4 1 3 4 4 6 3M36 6c-3-1-4 1-4 4 1 3 3 4 6 3"/>
+    <path d="m22 21-9-5-7 2 8 9 9 1"/>
+    <path d="M22 22c-4 8-5 17-4 25 1 8 7 13 15 13 8 0 15-6 15-14 0-6-3-11-7-15-5-7-12-10-19-9Z"/>
+    <path d="m41 31 17 9c3 2 3 5 0 7l-14-5"/>
+  </g>
+  <path d="M29 30c3 2 5 2 8 2-2 3-6 3-8-2Z" fill="#FFFFFF"/>
 </svg>

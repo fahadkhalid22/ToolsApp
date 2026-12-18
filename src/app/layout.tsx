@@ -7,8 +7,18 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: getSiteUrl(),
-  title: `${APP_NAME} — Everyday tools, one calm workspace`,
+  title: {
+    default: `${APP_NAME} — Dream. Build. Reach Higher.`,
+    template: `%s | ${APP_NAME}`,
+  },
   description: APP_DESCRIPTION,
+  applicationName: APP_NAME,
+  openGraph: {
+    title: `${APP_NAME} — Dream. Build. Reach Higher.`,
+    description: APP_DESCRIPTION,
+    siteName: APP_NAME,
+    type: "website",
+  },
 };
 
 export default function RootLayout({
