@@ -131,7 +131,7 @@ export function LoginScreen() {
         />
       </div>
       <p className={`${formStyles.footer} ${loginStyles.footer}`}>
-        New to ToolsApp? <Link href="/signup">Create an account</Link>
+        New to GIRAFEX? <Link href="/signup">Create an account</Link>
       </p>
     </AuthShell>
   );

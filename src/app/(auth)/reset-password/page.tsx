@@ -6,8 +6,8 @@ import {
 } from "@/components/auth/ResetPasswordScreen";
 
 export const metadata: Metadata = {
-  title: "Choose a new password — ToolsApp",
-  description: "Choose a new password for your ToolsApp account.",
+  title: "Choose a new password — GIRAFEX",
+  description: "Choose a new password for your GIRAFEX account.",
 };
 
 type ResetPasswordPageProps = {

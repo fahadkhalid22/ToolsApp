@@ -1,8 +1,6 @@
-# ToolsApp
+# GIRAFEX
 
-ToolsApp is a production-oriented multi-tool web platform built with Next.js,
-TypeScript, and Tailwind CSS. The product name and logo are temporary
-placeholders until final branding is selected.
+GIRAFEX is a multi-tool web platform built with Next.js, TypeScript, and Tailwind CSS.
 
 ## Local development
 
@@ -19,11 +17,16 @@ The account-entry routes live under `/login`, `/signup`, `/forgot-password`,
 `/reset-password`, and `/verify-email`. UI components call the typed service
 boundary in `src/lib/auth/`; they do not call a provider SDK directly.
 
-Local development uses a deterministic in-browser mock when Supabase is not
-configured. Production builds remain unconfigured instead of simulating a live
-account. Copy `.env.example` and provide the public Supabase project URL and
-publishable key when the provider adapter is implemented. Never expose a secret
-or service-role key to the browser.
+The app is connected to the GIRAFEX Supabase project through `@supabase/ssr`.
+Copy `.env.example` to `.env.local`, then set `NEXT_PUBLIC_SUPABASE_URL` and
+`NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`. The app uses cookie-backed sessions,
+PKCE callbacks, email/password sign-in and signup, email verification, password
+recovery, and Google OAuth initiation. The Google provider must be enabled and
+configured with OAuth credentials in the Supabase dashboard before Google sign-in
+can complete. Add `http://localhost:3000/**` and your deployed app URL to the
+Supabase Auth redirect allow list. Never expose a secret or service-role key to
+the browser. When credentials are absent in local development, a deterministic
+mock is used only for UI development.
 
 ## Discovery and local library
 

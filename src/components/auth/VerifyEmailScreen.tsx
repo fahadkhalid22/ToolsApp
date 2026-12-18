@@ -59,7 +59,7 @@ export function VerifyEmailScreen({ email = "", initialState }: VerifyEmailScree
         <AuthStatusPanel
           icon={<Check aria-hidden="true" size={36} strokeWidth={3} />}
           title="Email verified"
-          description="Your account is ready. Sign in to start using your ToolsApp workspace."
+          description="Your account is ready. Sign in to start using your GIRAFEX workspace."
           tone="success"
         >
           <AuthButton onClick={() => router.push("/login")} type="button">
@@ -120,7 +120,7 @@ export function VerifyEmailScreen({ email = "", initialState }: VerifyEmailScree
           Verification email sent to <strong>{email || "your inbox"}</strong>
         </div>
         <ol className={`${screenStyles.instructionList} ${styles.instructionList}`}>
-          <li>Check your inbox for an email from ToolsApp.</li>
+          <li>Check your inbox for an email from GIRAFEX.</li>
           <li>Select “Verify email” in the message.</li>
           <li>Return here and sign in to your workspace.</li>
         </ol>

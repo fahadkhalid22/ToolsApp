@@ -6,8 +6,8 @@ import {
 } from "@/components/auth/VerifyEmailScreen";
 
 export const metadata: Metadata = {
-  title: "Verify your email — ToolsApp",
-  description: "Verify your email address to finish setting up ToolsApp.",
+  title: "Verify your email — GIRAFEX",
+  description: "Verify your email address to finish setting up GIRAFEX.",
 };
 
 type VerifyEmailPageProps = {
