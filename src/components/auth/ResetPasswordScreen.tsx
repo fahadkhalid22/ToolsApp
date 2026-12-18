@@ -99,7 +99,7 @@ export function ResetPasswordScreen({ email = "", initialState }: ResetPasswordS
             Look for a message sent to <strong>{email || "your inbox"}</strong>. The link will expire for your protection.
           </div>
           <ol className={screenStyles.instructionList}>
-            <li>Open the email from ToolsApp.</li>
+            <li>Open the email from GIRAFEX.</li>
             <li>Select the secure reset link.</li>
             <li>Create a new password you don’t use elsewhere.</li>
           </ol>
@@ -166,7 +166,7 @@ export function ResetPasswordScreen({ email = "", initialState }: ResetPasswordS
         <AuthStatusPanel
           icon={<Check aria-hidden="true" size={36} strokeWidth={3} />}
           title="Password updated"
-          description="Your new password is ready. You can now sign in to ToolsApp."
+          description="Your new password is ready. You can now sign in to GIRAFEX."
           tone="success"
         >
           <AuthButton onClick={() => router.push("/login")} type="button">
