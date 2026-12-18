@@ -97,7 +97,11 @@ export function SignupScreen() {
       return;
     }
 
-    router.push(`/verify-email?email=${encodeURIComponent(email.trim())}`);
+    if (result.data.verificationRequired) {
+      router.push(`/verify-email?email=${encodeURIComponent(email.trim())}`);
+      return;
+    }
+    router.push("/");
   }
 
   async function handleGoogle() {
