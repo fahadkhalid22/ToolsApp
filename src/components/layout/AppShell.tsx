@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import {
   useCallback,
@@ -91,7 +92,7 @@ export function AppShell({ children, showRecentPanel = true }: AppShellProps) {
         <div className={styles.centerColumn}>
           <header className={styles.mobileHeader}>
             <Link aria-label={`${APP_NAME} home`} className={styles.mobileBrand} href="/">
-              <span className={styles.mobileBrandMark} aria-hidden="true" />
+              <Image src="/brand/girafex-mark.svg" alt="" aria-hidden="true" width={25} height={30} />
               <span className="font-heading">{APP_NAME}</span>
             </Link>
             <span className={styles.mobileActions}>
