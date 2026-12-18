@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
@@ -7,7 +8,7 @@ import {
   Calculator,
   FileText,
   GraduationCap,
-  Image,
+  Image as ImageIcon,
   LogIn,
   QrCode,
   Search,
@@ -25,7 +26,7 @@ import { IconGlyph, type IconName } from "../shared/IconGlyph";
 import styles from "./Sidebar.module.css";
 
 const categoryIcons = {
-  "Image Tools": Image,
+  "Image Tools": ImageIcon,
   "PDF Tools": FileText,
   Calculators: Calculator,
   "Student Tools": GraduationCap,
@@ -55,13 +56,8 @@ export function Sidebar({ instance = "desktop", onNavigate }: SidebarProps) {
 
   return (
     <div className={styles.sidebarInner}>
-      <Link className={styles.brand} href="/" onClick={onNavigate}>
-        <span className={styles.brandMark} aria-hidden="true">
-          <i />
-          <i />
-          <i />
-          <i />
-        </span>
+      <Link className={styles.brand} href="/" onClick={onNavigate} aria-label={`${APP_NAME} home`}>
+        <Image src="/brand/girafex-mark.svg" alt="" aria-hidden="true" width={36} height={42} priority />
         <span className="font-heading">{APP_NAME}</span>
       </Link>
 
