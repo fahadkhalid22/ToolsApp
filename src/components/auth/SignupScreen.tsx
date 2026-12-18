@@ -127,7 +127,7 @@ export function SignupScreen() {
     <div className={screenStyles.aside}>
       <AuthBrand />
       <div className={`${screenStyles.asideIntro} ${signupStyles.asideIntro}`}>
-        <h2 className="font-heading">Set up your ToolsApp account.</h2>
+        <h2 className="font-heading">Set up your GIRAFEX account.</h2>
         <p>Three short steps, then you’re ready to continue.</p>
       </div>
       <AuthStepper activeStep={step} steps={steps} />
