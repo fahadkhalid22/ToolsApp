@@ -1,4 +1,4 @@
-import { createBrowserClient } from "@supabase/ssr";
+import { createClient } from "@/lib/supabase/client";
 
 import { createAuthError, mapAuthProviderError } from "./errors";
 import type {
@@ -86,10 +86,7 @@ const developmentFallback =
   process.env.NODE_ENV === "development" && !hasPublicSupabaseConfig;
 
 function getBrowserClient() {
-  if (!supabaseUrl || !supabaseKey) {
-    throw new Error("Supabase public environment variables are missing.");
-  }
-  return createBrowserClient(supabaseUrl, supabaseKey);
+  return createClient();
 }
 
 function getRedirectUrl(path: string) {
